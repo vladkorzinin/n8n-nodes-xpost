@@ -1,6 +1,6 @@
 {
     "name": "n8n-nodes-xpost",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "description": "n8n nodes for xpost: post and schedule to X, Instagram, LinkedIn, Facebook, TikTok, YouTube, Threads, Bluesky and Pinterest, and trigger on published or failed posts.",
     "license": "MIT",
     "homepage": "https://xpost.to",
@@ -22,7 +22,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/vladkorzinin/n8n-nodes-xpost.git"
+        "url": "git+https://github.com/xpost-to/n8n-nodes-xpost.git"
     },
     "scripts": {
         "build": "n8n-node build",

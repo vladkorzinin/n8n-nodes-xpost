@@ -13,7 +13,7 @@ export class XpostApi implements ICredentialType {
 
 	icon: Icon = { light: 'file:../icons/xpost.svg', dark: 'file:../icons/xpost.dark.svg' };
 
-	documentationUrl = 'https://github.com/vladkorzinin/n8n-nodes-xpost?tab=readme-ov-file#credentials';
+	documentationUrl = 'https://github.com/xpost-to/n8n-nodes-xpost?tab=readme-ov-file#credentials';
 
 	properties: INodeProperties[] = [
 		{
